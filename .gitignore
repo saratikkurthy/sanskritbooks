@@ -25,6 +25,9 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+input_books/
+output_book/
+output_books/
 
 # PyInstaller
 #   Usually these files are written by a python script from a template
