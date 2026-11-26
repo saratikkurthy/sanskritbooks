@@ -1,0 +1,9 @@
+pymupdf 
+opencv-python-headless 
+ollama 
+aksharamukha 
+weasyprint 
+pydantic
+indic-transliteration
+playwright
+#playwright install chromium
